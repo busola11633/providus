@@ -1,0 +1,84 @@
+.parent{
+    position: absolute;
+    width:100% ;
+    height:100% ;
+    background-image: url( images/bg.jpg) ;
+    background-size: cover;
+    top: 0; left: 0;
+}
+.usie{
+    position: absolute;
+    background-color: orange;
+    width: 29%;
+    height:80%;
+    margin-top: 14%;
+    margin-left: 10%;
+    border-radius: 18px;
+}
+.img{
+    position: absolute;
+    background-size: cover;
+    width: 25%;
+    margin-left: 65%;
+    margin-top: 12%;
+}
+.ayo{
+    font-size: 25px;
+    margin-top: 34%;
+    margin-left: 10%;
+    position: absolute;
+}
+.anu{
+    position: absolute;
+    margin-top: 52%;
+    margin-left: 10%;
+    color: navyblue;
+    font-size: small;
+}
+.user{
+    position: absolute;
+    margin-top: 70%;
+    margin-left: 10%;
+    font-size: 13px;
+}
+.uche{
+    position: absolute;
+    margin-left: 29%;
+    margin-top: 67%;
+    width: 60%;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.old{
+    position: absolute;
+    margin-top: 83%;
+    margin-left: 10%;
+    font-size: 13px; 
+}
+.reh{
+    position: absolute;
+    margin-top: 80%;
+    margin-left: 29%;
+    width: 60%;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+
+}
+.presh{
+    position: absolute;
+    margin-top: 95%;
+    margin-left: 8%;
+    width: 85%;
+    padding: 8px;
+   border-radius: 5px;
+   border: none;
+    color: aliceblue;
+    outline: none;
+    background-color: darkslategrey;
+
+}
+
